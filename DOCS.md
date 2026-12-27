@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sjauijn/immich-tiktok-remover-HAOS/refs/heads/master/icon.png" alt="icon">
+  <img src="https://raw.githubusercontent.com/sjauijn/immich-tiktok-remover-HAOS/refs/heads/main/icon.png" alt="icon">
 </p>
 
 # Immich TikTok Remover — Home Assistant app
